@@ -201,3 +201,63 @@
 - 이미지 lazy 처리는 서버에서 불러오는 데이터만 하는걸로 (나머지는 거의 다 레이아웃에 들어가는 아이콘이니까)<br><br>
 - 파일을 서버로 보낼 때 webp로 변환해주는 npm패키지 사용법 알아보기<br><br>
   <br>
+
+---
+## 🗓️ 240715
+
+[🆙 맨 위로 바로가기](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#)
+
+### 주말동안 한 일
+
+- **장주원**
+  - 완료
+    - exchange-detail 페이지 pocketbase 데이터 연동
+    - chat-content 페이지 pocketbase realtime데이터를 사용한 채팅기능 구현<br><br>
+  - 미완료
+    - chat-content 페이지 ‘예약하기’, ‘거래완료’ 버튼 구현
+    - exchange-detail 페이지 채팅하기 버튼 → 채팅방으로 이동
+    <br><br>
+- **김가현**
+  - 완료 : 거래 목록 페이지 기능 구현
+    <br><br>
+  - 미완료
+    - 작성 코드 관심사 분리
+    - 검색 및 검색 결과 페이지 기능 구현
+    <br><br>
+- **용애경**
+  - 완료
+    - login/signup js 구현(w. 이지수)
+    - UserService.js 구현
+    - profile 페이지 구현 완료(프로필 이미지 반영, username 반영, 로그아웃 기능 구현)
+    - edit-profile 구현 완료(프로필 이미지, username, 성별 등 profile-detail 페이지에서 변경 시 바로 반영되도록 구현)
+    - profile-detail 구현 70% 완료(agree 관련 기능, 성별 선택, 주소 변경, username 및 프로필 사진 변경 구현 완료)
+    - 구현한 페이지들에 대하여 로딩 완료 후 렌더링 되도록 설정<br><br>
+  - 미완료
+    - profile-detail modal창(현재는 그냥 저장하기 버튼 선택 시 바로 edit-profile 페이지로 돌아가 확인할 수 있도록 함)
+    - 유저의 프로필 이미지 webp로 변환해 가져오기<br><br>
+- **이지수**
+  - 완료
+    - login/signup js 구현(w. 용애경)<br><br>
+  - 미완료
+    - 채팅 목록 페이지 기능 구현 (채팅 내용 불러오기)
+    - signup2/login2 버튼 활성화 스타일 수정
+    - signup2/login2 첫 번째 input 수정(입력한 번호 넣기, disabled → readonly)
+    <br><br>
+
+### 오늘 할 일
+
+- **장주원** : vite.config.js파일 수정(.env파일 적용되도록), chat-content 페이지 ‘예약하기’, ‘거래완료’ 버튼 구현, exchange-detail 페이지 채팅하기 버튼 기능 구현<br><br>
+- **김가현** : 거래 목록 페이지 관심사 분리, 검색, 검색 결과 페이지 기능 구현<br><br>
+- **용애경** : wiki 작성<br><br>
+- **이지수** : 채팅 목록 기능 구현 완료, login2/signup2 페이지 수정<br><br>
+
+### Issues
+<br><br>
+
+### 추가사항
+- 범쌤 중간점검 내용
+  - 로그인, 회원가입 페이지 UI 수정
+  - 데이터 로딩되는 시간에 로딩화면 or 스켈레톤UI 적용 고려해볼 것
+  - .env파일 vite 공식페이지 참고해보고 적용 안되면 질의응답에 질문글 작성할 것<br><br>
+<br>
+---
