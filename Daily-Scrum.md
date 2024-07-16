@@ -133,7 +133,14 @@
 ### 추가사항
 
 - [CANVA](https://www.canva.com/ko_kr/) 가입하기<br>[![alt text](https://img.shields.io/badge/Canva-00C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)](https://www.canva.com/ko_kr/)<br><br>
-- **안전한 merge/rebase 과정** - `feature/기능` 브랜치의 변경사항을 커밋한다. - `git switch develop` 명령으로 `develop` 브랜치로 이동한다. - `git pull` 명령으로 최신 내용으로 업데이트 한다. - `git switch feature/기능` 브랜치로 이동한다. - `git merge develop` 명령으로 업데이트 된 `develop` 브랜치의 내용을 `feature/기능` 브랜치에 병합한다. - 충돌이 발생했다면 충돌이 발생한 파일을 모두 찾아서 충돌을 해결하고 저장한다. - 충돌 해결 후 커밋을 하고 프로젝트 저장소로 `push` 한다.
-  <br>
+- **안전한 merge/rebase 과정**
+  - `feature/기능` 브랜치의 변경사항을 커밋한다.
+  - `git switch develop` 명령으로 `develop` 브랜치로 이동한다.
+  - `git pull` 명령으로 최신 내용으로 업데이트 한다.
+  - `git switch feature/기능` 브랜치로 이동한다.
+  - `git merge develop` 명령으로 업데이트 된 `develop` 브랜치의 내용을 `feature/기능` 브랜치에 병합한다.
+  - 충돌이 발생했다면 충돌이 발생한 파일을 모두 찾아서 충돌을 해결하고 저장한다.
+  - 충돌 해결 후 커밋을 하고 프로젝트 저장소로 `push` 한다.
+    <br>
 
 ---
