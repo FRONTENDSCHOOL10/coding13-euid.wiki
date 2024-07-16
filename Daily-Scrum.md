@@ -18,7 +18,7 @@
 
 ## 🗓️ 240708
 
-[🆙 맨 위로 바로가기](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum)
+[🆙 맨 위로 바로가기](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#)
 
 ### 주말동안 한 일
 
@@ -54,7 +54,7 @@
 
 ## 🗓️ 240709
 
-[🆙 맨 위로 바로가기](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum)
+[🆙 맨 위로 바로가기](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#)
 
 ### 어제 한 일
 
@@ -89,7 +89,7 @@
 
 ## 🗓️ 240710
 
-[🆙 맨 위로 바로가기](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum)
+[🆙 맨 위로 바로가기](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#)
 
 ### 어제 한 일
 
