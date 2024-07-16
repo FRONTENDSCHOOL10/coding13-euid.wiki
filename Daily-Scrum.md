@@ -13,6 +13,7 @@
 - [🗓️ 240711](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240711)
 - [🗓️ 240715](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240715)
 - [🗓️ 240716](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240716)
+<br>
 
 ---
 
@@ -141,7 +142,7 @@
   - `git switch feature/기능` 브랜치로 이동한다.
   - `git merge develop` 명령으로 업데이트 된 `develop` 브랜치의 내용을 `feature/기능` 브랜치에 병합한다.
   - 충돌이 발생했다면 충돌이 발생한 파일을 모두 찾아서 충돌을 해결하고 저장한다.
-  - 충돌 해결 후 커밋을 하고 프로젝트 저장소로 `push` 한다.
+  - 충돌 해결 후 커밋을 하고 프로젝트 저장소로 `push` 한다.<br><br>
     <br>
 
 ---
