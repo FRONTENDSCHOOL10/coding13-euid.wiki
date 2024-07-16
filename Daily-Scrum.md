@@ -82,7 +82,12 @@
 
 ### 추가사항
 
-- 최종 목표 확정에 따른 추가 구현할 페이지 - 채팅목록 - 이지수 - 채팅창 - 장주원 - 검색결과 페이지 추가구현 (재사용) - 김가현 - 검색 페이지 최근 검색목록 (원래 페이지에 추가) - 김가현 - 프로필 상세 ← 장주원
+- 최종 목표 확정에 따른 추가 구현할 페이지
+  - 채팅목록 - 이지수 
+  - 채팅창 - 장주원 
+  - 검색결과 페이지 추가구현 (재사용) - 김가현 
+  - 검색 페이지 최근 검색목록 (원래 페이지에 추가) - 김가현 
+  - 프로필 상세 ← 장주원
   <br>
 
 ---
@@ -144,3 +149,62 @@
     <br>
 
 ---
+
+## 🗓️ 240711
+
+[🆙 맨 위로 바로가기](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#)
+
+### 어제 한 일
+
+- **장주원**
+  - 완료
+    - chat-content 페이지 마크업 & 스타일링
+    - home, exchange-detail, chat-content 페이지 반응형 UI 작업
+    <br>
+  - 미완료
+    - profile-detail 페이지 modal창 구현
+    - wiki 작성
+    <br>
+- **김가현**
+  - 완료 : 검색 결과 페이지 마크업 및 스타일링 + 반응형 UI
+    ![2024-07-10 11 52 17](https://github.com/user-attachments/assets/a1a6ebbf-f235-4bfb-a3a1-ab7b3b03717e)
+    <br><br>
+  - 미완료 : 작업한 페이지 코드 리팩토링
+    <br>
+- **용애경** : edit-profile/index.html UX 개선, 마크업 수정, profile, edit-profile screen size md까지 반응형으로 구현.
+  - 완료
+    - edit-profile/index.html UX 개선
+      <img width="200" alt="스크린샷 2024-07-11 오후 1 04 51" src="https://github.com/user-attachments/assets/185ad385-a256-49ba-9c7e-9eb6d6f0d43c">
+    - 마크업 수정
+    - profile/index.html, edit-profile/index.html screen size md까지 반응형으로 구현
+  <br>
+  - 미완료
+<br>
+- **이지수**
+  - 완료
+    - start랑 category 마크업 수정, start, category, chat 반응형 UI 작업
+    <br>
+  - 미완료
+    - login, signup 페이지 반응형 UI 작업<br><br>
+
+### 오늘 할 일
+
+- **장주원** : profile-detail 페이지 반응형 UI 작업 및 modal창 구현<br><br>
+- **김가현** : 작업한 페이지(거래 목록, 검색) 코드 리팩토링 / 반응형 UI 작업<br><br>
+- **용애경** : wiki 작성, edit-profile/index.html 4기 글자 수정<br><br>
+- **이지수** : login, signup 페이지 반응형 UI 작업<br><br>
+
+### Issues
+
+- 작성했던 벡로그 체크하고 → 체크완료 → 앞으로 하나씩 해결<br><br>
+- 포켓베이스에 데이터베이스를 조금 채워놔야 작업하기 수월함. + 포켓베이스 정상적으로 되는지 확인 후 각자 기능구현<br><br>
+- 링크 페이지끼리 연결 확인하기 → 각자 구현중인 페이지 push할 때 본인이 맡은 페이지 연결부 확인 후 추가<br><br>
+- Netlify 배포 잘 되는 것 같음.<br><br>
+
+### 추가사항
+- 접근성 체크리스트 <- 슬비쌤의 필수목록 + 추가하고 싶은거 추가해서 각자 맡은 페이지 한번 체크 슥 하고 넘어갑시다<br><br>
+- 아이콘 전부 정적 자산으로 (public폴더로) ㄱㄱ<br><br>
+- svg sprite로 사용하는건 시간을 많이 잡아먹어서 나중에 시간 남으면 개선할 사항으로 남겨놓읍시다<br><br>
+- 이미지 lazy 처리는 서버에서 불러오는 데이터만 하는걸로 (나머지는 거의 다 레이아웃에 들어가는 아이콘이니까)<br><br>
+- 파일을 서버로 보낼 때 webp로 변환해주는 npm패키지 사용법 알아보기<br><br>
+  <br>
