@@ -14,7 +14,7 @@
 
 ### 📍 project overview
 
-- 온라인 중고거레 플랫폼 **엔터이듬(Enter-EUID)**을 구현합니다.
+- 온라인 중고거레 플랫폼 **엔터이듬 Enter-EUID**을 구현합니다.
 <br />
 
 ### 💡 feature
