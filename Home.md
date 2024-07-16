@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Enter-EUID</h1>
+  <h1>🏡 home 🏡</h1>
   <img src="https://github.com/user-attachments/assets/83a7da13-7696-45d2-976e-0036e0570432" width="100px">
 </div>
 
