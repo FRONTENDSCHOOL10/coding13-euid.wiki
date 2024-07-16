@@ -6,6 +6,11 @@
 ---
 ## 날짜별 데일리 스크럼 바로가기
 - [🗓️ 240708](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240708)
+- [🗓️ 240709](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240709)
+- [🗓️ 240710](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240710)
+- [🗓️ 240711](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240711)
+- [🗓️ 240715](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240715)
+- [🗓️ 240716](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240716)
 ---
 ## 🗓️ 240708
 ### 주말동안 한 일
