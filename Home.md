@@ -49,6 +49,10 @@
 - 코딩을 일삼조🧑🏻‍💻
 <br />
 
+### 📍 Team goals
+- 시안에 있는 것을 다 하진 못해도 요구사항에 충실하자. 요구사항 만큼은 완벽히!
+<br />
+
 ### 📍 Team members
 
 | ![IMG_9568](https://github.com/user-attachments/assets/eed5be7b-57f7-4367-817d-ac6d08e23061)                                                                                                                                                                                                                    | ![IMG_9568](https://github.com/user-attachments/assets/eed5be7b-57f7-4367-817d-ac6d08e23061)                                                                        | ![IMG_9568](https://github.com/user-attachments/assets/eed5be7b-57f7-4367-817d-ac6d08e23061)                                                                                                                                                                                                                           | ![IMG_9568](https://github.com/user-attachments/assets/eed5be7b-57f7-4367-817d-ac6d08e23061)                                                                         |
