@@ -15,7 +15,7 @@
 | 김가현         | `HTML&CSS` 거래 목록, 검색, 검색 결과 페이지<br>`JavaScript` 거래 목록 페이지 기능 구현                                                                                                                                       | 50%    |
 | 용애경         | `HTML&CSS` profile 페이지, edit-profile 페이지 구현 <br>`JavaScript` login페이지, signup페이지 기능 구현, profile, edit-profile, profile-detail 페이지 기능 구현                                                              | 85%    |
 | 이지수         | `HTML&CSS` start, category, login/signup, chat 페이지 구현<br>`JavaScript` login/signup 페이지, chat 페이지 기능 구현                                                                                                         | 50%    |
-| 전체 진행 상황 | 메인 페이지 퍼블리싱 완료 후 전체적인 자바스크립트 기능 구현 진행 중                                                                                                                                                          | 80%    |
+| <mark>전체 진행 상황</mark> | 메인 페이지 퍼블리싱 완료 후 전체적인 자바스크립트 기능 구현 진행 중                                                                                                                                                          | 80%    |
 
 <br>
 
