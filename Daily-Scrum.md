@@ -302,7 +302,7 @@
 - **이지수** : 로그인/회원가입 페이지 수정<br><br>
 
 ### Issues
-- 페이지마다 `UserSevice.currentUser()` 실행해서 로그인 상태 refresh하기
+- 페이지마다 `UserSevice.currentUser()` 실행해서 로그인 상태 refresh하기<br><br>
 - **모듈 프로그래밍에서는 js 파일을 하나만 연결해서 사용해야 한다고… ← 모여서 다같이 검토하기**<br><br>
 
 ### 추가사항
