@@ -13,6 +13,7 @@
 - [🗓️ 240711](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240711)
 - [🗓️ 240715](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240715)
 - [🗓️ 240716](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240716)
+- [🗓️ 240717](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240717)
 <br>
 
 ---
@@ -307,4 +308,54 @@
 
 ### 추가사항
 <br><br>
-<br>
+
+---
+
+## 🗓️ 240717
+
+[🆙 맨 위로 바로가기](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#)
+
+### 어제 한 일
+
+- **장주원**
+  - 완료
+    - chat-content ‘예약하기’, ‘거래완료’ 버튼 구현
+    - header 지역표시 및 검색페이지로 연결<br><br>
+  - 미완료
+      <br><br>
+- **김가현**
+  - 완료 : 검색 페이지 검색 기능, 검색 결과 페이지 기능 일부 구현
+    <br><br>
+  - 미완료
+    - 검색 결과 페이지 모달 필터링 기능
+      <br><br>
+- **용애경**
+  - 완료
+    - Wiki작성. 유저의 프로필 이미지 webp로 변환해 가져오기<br><br>
+  - 미완료
+    - 저장완료 modal
+    - Skeleton UI
+    - 접근성 체크리스트 다시 볼 것<br><br>
+- **이지수**
+  - 완료
+    - 로그인/회원가입 페이지 UI 수정<br><br>
+  - 미완료
+    - 카테고리 페이지 기능
+      <br><br>
+
+### 오늘 할 일
+
+- **장주원** : <br><br>
+- **김가현** : 검색 결과 페이지 모달 필터링 기능, 코드 리팩토링<br><br>
+- **용애경** : 저장완료 modal, 접근성 체크리스트 다시 볼 것, 렌더링 스피너(로딩) 구현<br><br>
+- **이지수** : 카테고리 페이지 카테고리 저장/검색 기능 구현<br><br>
+
+### Issues
+<br><br>
+
+### 추가사항
+- 발표 순서 정하기 → 9번째 확정!<br>
+
+<br><br>
+
+---
