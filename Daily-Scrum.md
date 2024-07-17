@@ -7,13 +7,7 @@
 
 ## 날짜별 데일리 스크럼 바로가기
 
-- [🗓️ 240708](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240708)
-- [🗓️ 240709](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240709)
-- [🗓️ 240710](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240710)
-- [🗓️ 240711](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240711)
-- [🗓️ 240715](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240715)
-- [🗓️ 240716](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240716)
-- [🗓️ 240717](https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240717)
+<a href='https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240708' target="_blank"><img alt='google calendar' src='https://img.shields.io/badge/240708-100000?style=for-the-badge&logo=google calendar&logoColor=FFFFFF&labelColor=373E6A&color=373E6A'/></a> <a href='https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240709' target="_blank"><img alt='google calendar' src='https://img.shields.io/badge/240709-100000?style=for-the-badge&logo=google calendar&logoColor=FFFFFF&labelColor=699AFE&color=699AFE'/></a> <a href='https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240710' target="_blank"><img alt='google calendar' src='https://img.shields.io/badge/240710-100000?style=for-the-badge&logo=google calendar&logoColor=white&labelColor=373E6A&color=373E6A'/></a> <a href='https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240711' target="_blank"><img alt='google calendar' src='https://img.shields.io/badge/240711-100000?style=for-the-badge&logo=google calendar&logoColor=FFFFFF&labelColor=699AFE&color=699AFE'/></a> <a href='https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240715' target="_blank"><img alt='google calendar' src='https://img.shields.io/badge/240715-100000?style=for-the-badge&logo=google calendar&logoColor=white&labelColor=373E6A&color=373E6A'/></a> <a href='https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240716' target="_blank"><img alt='google calendar' src='https://img.shields.io/badge/240716-100000?style=for-the-badge&logo=google calendar&logoColor=FFFFFF&labelColor=699AFE&color=699AFE'/></a> <a href='https://github.com/FRONTENDSCHOOL10/coding13-euid/wiki/Daily-Scrum#%EF%B8%8F-240717' target="_blank"><img alt='google calendar' src='https://img.shields.io/badge/240717-100000?style=for-the-badge&logo=google calendar&logoColor=white&labelColor=373E6A&color=373E6A'/></a>
 <br>
 
 ---
